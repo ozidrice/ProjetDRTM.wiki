@@ -1,6 +1,6 @@
 //PREMIERE UTILISATION 
 
-/*se mettre dans le dossier que l'on veut où seront mis les projet git*/
+/* se mettre dans le dossier que l'on veut où seront mis les projet git */
 
 git init 
 
