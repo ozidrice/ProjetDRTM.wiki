@@ -11,9 +11,12 @@ git config user.email "emailDeVotreGit@mail.com"
 git remote add origin https://github.com/ozidrice/ProjetDRT.git
 
 
+
+
 //RECUPERER CE QUI EST SUR LE GIT
 
 git clone https://github.com/ozidrice/ProjetDRT.git
+
 
 
 
