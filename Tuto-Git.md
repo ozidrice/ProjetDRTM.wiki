@@ -1,9 +1,13 @@
 //PREMIERE UTILISATION 
+
 /*se mettre dans le dossier que l'on veut où seront mis les projet git*/
 
 git init 
+
 git config user.name "prenom NOM"
+
 git config user.email "emailDeVotreGit@mail.com"
+
 git remote add origin https://github.com/ozidrice/ProjetDRT.git
 
 
